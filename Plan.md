@@ -1,5 +1,13 @@
 # Plan
-### Organization, Goals description, Releases by phases
-### TechStack
+## Technologies and Tools:
+* .NET
+* C#
+* PostgreSQL
+* Dapper
+* Docker
+* JWT
 
-Go to -> [Document Link](https://docs.google.com/document/d/1rTQ4vGkdmmXnmc9xuSMiI3QpoGo1o9638-eMgYkCOi8/edit?usp=sharing)
+* Trello
+* Git
+* Github
+
