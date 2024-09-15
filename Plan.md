@@ -120,7 +120,6 @@
 #### Currency Conversion (Optional):
 - Implement logic to convert expenses in different currencies to the user's preferred currency using currency conversion services.
 
----
-
-### Dockerization:
+#### Dockerization:
 - API dockerization
+- Add image to Docker compose
