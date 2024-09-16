@@ -29,9 +29,8 @@
 #### Domain Models and Signatures:
 - Define the domain models for User, Expense, Income, Budget, and Goal.
 - Create the interfaces for the repositories using good practices.
-- Define service contracts and initial business logic.
 
-#### Database and Repository Setup:
+#### Database Setup:
 - Configure Docker for the database.
 - Configure database migrations for table creation.
 - Add Dapper for database integration.
