@@ -1,3 +1,8 @@
+# High-Level Diagram
+![Screenshot from 2024-09-15 22-33-24](https://github.com/user-attachments/assets/0ec69cb4-0219-411b-a5bd-27364f56898c)
+
+**Go to** [Link](https://drive.google.com/file/d/1-T2PFm3Y85J2vZFViRYweUgMtFT-120Q/view?usp=sharing) **for more details**
+
 # Domain
 
 ## Entities
