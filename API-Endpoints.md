@@ -41,6 +41,17 @@
      }
      ```
 
+4. **POST /api/auth/password-reset/verification**
+   Verify the code sent and try to reset the password
+   - **Request body:**
+     ```json
+     {
+       "code": "string",
+       "email": "string",
+       "newPassword": "string"
+     }
+     ```
+
 ## Expense Endpoints
 
 1. **POST /api/expenses**
