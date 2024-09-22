@@ -103,11 +103,15 @@
 
 - Implement logic to allow users to set a monthly budget.
 - Implement alerts when the user is close to exceeding the budget (e.g., at 80% of the budget).
+- Logic for tracking of monthly budget.
+- Logic for reverse tracking of monthly budget.
 
 #### Savings Goals:
 
 - Allow users to create savings goals with a monetary target and a deadline.
 - Implement progress tracking towards savings goals with automatic notifications upon reaching milestones.
+- Logic for tracking active goals.
+- Logic for reverse active goals.
 
 #### Recurring Expenses:
 
