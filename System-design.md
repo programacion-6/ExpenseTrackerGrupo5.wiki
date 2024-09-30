@@ -1,6 +1,7 @@
 # High-Level Diagram
 ![Screenshot from 2024-09-16 07-39-32](https://github.com/user-attachments/assets/b3474bc8-b43b-43d2-b2fe-992475c4d831)
 
+![Screenshot from 2024-09-30 09-29-13](https://github.com/user-attachments/assets/e4199d68-cf9e-49f5-ab97-d98122c31517)
 
 **Go to** [Link](https://drive.google.com/file/d/1-T2PFm3Y85J2vZFViRYweUgMtFT-120Q/view?usp=sharing) **for more details**
 
