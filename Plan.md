@@ -10,6 +10,11 @@
 - Dapper
 - Docker
 - JWT
+- MailKit
+- Ethereal (SMTP server)
+- BCrypt
+- FluentValidation
+- AutoMapper
 
 - Trello
 - Git
@@ -18,6 +23,7 @@
 ---
 
 ## Project Milestones
+### [Click here to go to Trello](https://trello.com/b/cdZUiW3A/expensetrackergrupo5)
 
 ## Phase 1 - Setup:
 
